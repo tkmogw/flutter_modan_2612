@@ -12,7 +12,7 @@ class MainContent extends StatelessWidget{
       children: [
         Container(
           height: 20,
-          child : Align(
+          child : Align( 
             alignment: Alignment.centerLeft,
             child: Padding(
                 child: FittedBox(
